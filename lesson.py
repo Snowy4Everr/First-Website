@@ -35,3 +35,4 @@ mood = "happy"
 hobby = "painting"
 city = "New York"
 print(f"It is {date}, and it is {weather} outside. I am {mood} when I am {hobby} in {city}.")
+print("We did it!")
